@@ -1,0 +1,6 @@
+Name: EDEMA RAY CHIENWATU
+Matric Number:22CH032020 
+Machine Learning Algorithm Used: Linear Regression
+Model Persistence Method: Pickle
+Live URL: 
+GitHub Repository:
